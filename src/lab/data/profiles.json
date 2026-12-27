@@ -1,0 +1,22 @@
+[
+  {
+    "model": "llama3.2:1b",
+    "family": "Llama",
+    "digest": "baf6a787fdffd633537aa2eb51cfd54cb93ff08e28040095462bb63daf552878",
+    "license": "Llama 3.2 Community License",
+    "max_context": 8192,
+    "native_tools": false,
+    "approved": true,
+    "evidence": "reports/hardened-llama32-all-20261227-154408"
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "family": "Qwen",
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "license": "Apache 2.0",
+    "max_context": 8192,
+    "native_tools": false,
+    "approved": true,
+    "evidence": "reports/hardened-qwen25-all-20261227-155900"
+  }
+]

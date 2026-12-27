@@ -1,0 +1,7 @@
+{
+  "name": "support-desk-lab-eval",
+  "private": true,
+  "description": "Evaluation tools only. Never packaged with the app.",
+  "engines": { "node": ">=24.15.0" },
+  "devDependencies": { "promptfoo": "0.128.0" }
+}

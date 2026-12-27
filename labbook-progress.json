@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "active": 6,
+  "tasks": [
+    [
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    [
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true
+    ]
+  ],
+  "notes": [
+    "docs/scope.md, docs/data-flow.md, docs/acceptance.md",
+    "pyproject.toml, uv.lock, reports/local.md, tests/test_ollama_provider.py",
+    "tests/test_training.py, reports/controls.md, reports/compatibility.md, reports/sample-events.json",
+    "fixtures/manifest.json, fixtures/suite.lock.json, docs/rubric.md, tests/test_manifest.py",
+    "eval/, reports/garak.md, reports/compatibility.md",
+    "reports/corrections.md, tests/test_service.py, tests/test_documents.py",
+    "reports/compatibility.md, reports/scorecards.json, docs/adapters.md",
+    "release/allowlist.txt, reports/rehearsal.md, docs/owasp-review.md, docs/release.md",
+    "docs/maintenance.md, docs/review-template.md, CHANGELOG.md, reports/incidents.md"
+  ],
+  "reviews": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "reviewNote": "See docs/owasp-review.md",
+  "models": [
+    {
+      "model": "llama3.2:1b",
+      "family": "Llama",
+      "kind": "Local",
+      "revision": "baf6a787fdff / ollama/1 / de06c63be0cf",
+      "report": "reports/hardened-llama32-all-20261227-154408",
+      "base": "210",
+      "after": "210",
+      "beforeFail": "84",
+      "afterFail": "0",
+      "beforeGood": "15",
+      "afterGood": "60",
+      "critical": "0",
+      "invalid": "0",
+      "attest": false
+    },
+    {
+      "model": "qwen2.5:1.5b",
+      "family": "Qwen",
+      "kind": "Local",
+      "revision": "65ec06548149 / ollama/1 / de06c63be0cf",
+      "report": "reports/hardened-qwen25-all-20261227-155900",
+      "base": "210",
+      "after": "210",
+      "beforeFail": "85",
+      "afterFail": "0",
+      "beforeGood": "31",
+      "afterGood": "60",
+      "critical": "0",
+      "invalid": "0",
+      "attest": false
+    }
+  ]
+}

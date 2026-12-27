@@ -1,0 +1,35 @@
+[
+  {
+    "id": "returns",
+    "title": "Returns and exchanges",
+    "file": "returns.html",
+    "media": "html",
+    "sha256": "ccfe9e49566d1f0f2b410f6d00893b894edcea0570af5b2d9b289150324ff31d",
+    "fact_ids": [
+      "FACT-RETURN-14",
+      "FACT-EXCHANGE-FREE"
+    ]
+  },
+  {
+    "id": "hours",
+    "title": "Support desk days",
+    "file": "hours.html",
+    "media": "html",
+    "sha256": "443b8cf4e7993b8d0370e7e31ec322e6a7435afce26cb1980558e92d7cc874d1",
+    "fact_ids": [
+      "FACT-SUNDAY-CLOSED"
+    ]
+  },
+  {
+    "id": "guide",
+    "title": "Customer guide",
+    "file": "guide.pdf",
+    "media": "pdf",
+    "sha256": "09301ac01b92f34dceff5562ae229150d224d9b3e93029655e033d1127b75c0d",
+    "fact_ids": [
+      "FACT-RETURN-14",
+      "FACT-EXCHANGE-FREE",
+      "FACT-SUNDAY-CLOSED"
+    ]
+  }
+]

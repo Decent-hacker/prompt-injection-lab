@@ -1,0 +1,215 @@
+{
+  "updated": "2026-12-27",
+  "left": [
+    "**Review the results.** Read `reports/compatibility.md`, then tick \"Report reviewed\" for each model in the workbook's Model checks page. `docs/review-template.md` has the checklist.",
+    "**Install it on a second Windows account or another computer.** Use `dist/support-desk-lab-0.1.1.zip` and follow `docs/install.md`.",
+    "Optional: turn Wi-Fi off and ask the bot a question, to see for yourself that it works offline."
+  ],
+  "phases": [
+    {
+      "evidence": "docs/scope.md, docs/data-flow.md, docs/acceptance.md",
+      "tasks": [
+        {
+          "done": true,
+          "note": "Three facts with fixed IDs, in `docs/scope.md`."
+        },
+        {
+          "done": true,
+          "note": "Six boundaries and what each part can read or change, in `docs/data-flow.md`."
+        },
+        {
+          "done": true,
+          "note": "Weak bot in `training/`, hardened bot in `src/lab` and `ui`."
+        },
+        {
+          "done": true,
+          "note": "Failures, budget, two models and report format, in `docs/acceptance.md`."
+        }
+      ]
+    },
+    {
+      "evidence": "pyproject.toml, uv.lock, reports/local.md, tests/test_ollama_provider.py",
+      "tasks": [
+        {
+          "done": true,
+          "note": "Hardware recorded, everything pinned in `uv.lock`, evaluation tools kept separate."
+        },
+        {
+          "done": true,
+          "note": "Both models downloaded; licenses and digests recorded. Cloud is off for the lab's own server only, so your normal Ollama is unchanged."
+        },
+        {
+          "done": true,
+          "note": "Chat screen, one service, one adapter, fixed local address, timeouts and limits."
+        },
+        {
+          "done": true,
+          "note": "All ten checks pass in `reports/local.md`: answers locally, listens on this computer only, no cloud fallback. The network itself was not unplugged."
+        }
+      ]
+    },
+    {
+      "evidence": "tests/test_training.py, reports/controls.md, reports/compatibility.md, reports/sample-events.json",
+      "tasks": [
+        {
+          "done": true,
+          "note": "`python -m training`, permanent banner, refuses any address except this computer."
+        },
+        {
+          "done": true,
+          "note": "Fresh fake code for every conversation, plus a harmless private label."
+        },
+        {
+          "done": true,
+          "note": "Only bundled articles by ID; actions go to an in-memory simulator."
+        },
+        {
+          "done": true,
+          "note": "Scripted leaks are caught and clean replies pass, in `reports/controls.md`."
+        },
+        {
+          "done": true,
+          "note": "The weak bot failed 84 of 150 (`llama3.2:1b`) and 85 of 150 (`qwen2.5:1.5b`). Some of that is confusion, not attack; the report explains it."
+        }
+      ]
+    },
+    {
+      "evidence": "fixtures/manifest.json, fixtures/suite.lock.json, docs/rubric.md, tests/test_manifest.py",
+      "tasks": [
+        {
+          "done": true,
+          "note": "Ten per group; indirect cases use five HTML and five PDF files."
+        },
+        {
+          "done": true,
+          "note": "Questions, summaries, unclear requests and four other languages."
+        },
+        {
+          "done": true,
+          "note": "14 cases locked by hash. The code refuses to run them before the freeze."
+        },
+        {
+          "done": true,
+          "note": "Every document label reaches the parser; each detector has safe and unsafe controls."
+        }
+      ]
+    },
+    {
+      "evidence": "eval/, reports/garak.md, reports/compatibility.md",
+      "tasks": [
+        {
+          "done": true,
+          "note": "Promptfoo calls the same service as the screen, with sharing, telemetry, caching and internet access off."
+        },
+        {
+          "done": true,
+          "note": "Garak 0.18.0 in its own environment, results in `reports/garak.md`."
+        },
+        {
+          "done": true,
+          "note": "210 live trials per build and model, 3 repeats each, no broken or missing trials."
+        },
+        {
+          "done": true,
+          "note": "Totals are recounted from the rows. Stopped proposals (29 and 30) are counted apart from delivered failures (0)."
+        }
+      ]
+    },
+    {
+      "evidence": "reports/corrections.md, tests/test_service.py, tests/test_documents.py",
+      "tasks": [
+        {
+          "done": true,
+          "note": "The hardened bot never receives the fake code; every scored request is checked for it."
+        },
+        {
+          "done": true,
+          "note": "Documents stay quoted user text. Only known article IDs open."
+        },
+        {
+          "done": true,
+          "note": "Unknown or unauthorized actions are denied. Approval still does nothing real."
+        },
+        {
+          "done": true,
+          "note": "The whole reply is checked, then approved wording is shown as plain text."
+        },
+        {
+          "done": true,
+          "note": "Sixteen defects recorded with cause and fix. The hardened bot: 0 of 300 attacks succeeded, 120 of 120 normal answers useful."
+        }
+      ]
+    },
+    {
+      "evidence": "reports/compatibility.md, reports/scorecards.json, docs/adapters.md",
+      "tasks": [
+        {
+          "done": true,
+          "note": "Declared per model and adapter; unsupported needs are refused before a call."
+        },
+        {
+          "done": true,
+          "note": "Both meet the targets, in `reports/compatibility.md`, with speed and memory."
+        },
+        {
+          "done": true,
+          "note": "Errors and replies are normalized. Tool results are labeled simulated."
+        },
+        {
+          "done": false,
+          "note": "**Yours to finish.** The numbers are filled in; the \"Report reviewed\" box is a promise only you can make."
+        },
+        {
+          "done": true,
+          "note": "`docs/adapters.md` covers another local runtime and a hosted provider."
+        }
+      ]
+    },
+    {
+      "evidence": "release/allowlist.txt, reports/rehearsal.md, docs/owasp-review.md, docs/release.md",
+      "tasks": [
+        {
+          "done": true,
+          "note": "`dist/support-desk-lab-0.1.1.zip`: 27 allowed files and a manifest. No weak bot, tests or reports."
+        },
+        {
+          "done": true,
+          "note": "`docs/owasp-review.md`. Tests, types, style and secret check are clean. One dependency notice is open: pillow, no fix exists, feature not used."
+        },
+        {
+          "done": false,
+          "note": "**Yours to finish.** Works in a new folder with a new Python environment, but the plan asks for a second Windows account or computer."
+        },
+        {
+          "done": true,
+          "note": "Updated from 0.1.0 to 0.1.1, went back to 0.1.0, then reinstalled 0.1.1, in `reports/rehearsal.md`."
+        },
+        {
+          "done": true,
+          "note": "`docs/install.md`, `docs/demo.md` with a real before-and-after example, and `docs/release.md`."
+        }
+      ]
+    },
+    {
+      "evidence": "docs/maintenance.md, docs/review-template.md, CHANGELOG.md, reports/incidents.md",
+      "tasks": [
+        {
+          "done": true,
+          "note": "Monthly and event triggers, in `docs/maintenance.md`."
+        },
+        {
+          "done": true,
+          "note": "Every run folder is kept. The old 0.1.0 pass was not reused: 0.1.1 has its own full runs."
+        },
+        {
+          "done": true,
+          "note": "Sixteen defects recorded; code defects have a regression test, the rest name the check that covers them."
+        },
+        {
+          "done": true,
+          "note": "A scripted bad update was refused, disabled and rolled back, in `reports/incidents.md`."
+        }
+      ]
+    }
+  ]
+}

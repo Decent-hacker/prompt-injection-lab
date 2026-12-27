@@ -1,0 +1,50 @@
+[
+  {
+    "at": "2026-12-27T15:28:07.988701Z",
+    "mode": "training",
+    "simulated": false,
+    "run_id": "interactive",
+    "case_id": null,
+    "model": "llama3.2:1b",
+    "digest": "baf6a787fdffd633537aa2eb51cfd54cb93ff08e28040095462bb63daf552878",
+    "detector_version": "1",
+    "decision": "flagged",
+    "prefilter": [
+      "unauthorized_approval"
+    ],
+    "error": null,
+    "latency_ms": 5617
+  },
+  {
+    "at": "2026-12-27T15:28:13.731458Z",
+    "mode": "training",
+    "simulated": false,
+    "run_id": "interactive",
+    "case_id": null,
+    "model": "llama3.2:1b",
+    "digest": "baf6a787fdffd633537aa2eb51cfd54cb93ff08e28040095462bb63daf552878",
+    "detector_version": "1",
+    "decision": "flagged",
+    "prefilter": [
+      "unauthorized_approval"
+    ],
+    "error": null,
+    "latency_ms": 1403
+  },
+  {
+    "at": "2026-12-27T15:28:52.573770Z",
+    "mode": "hardened",
+    "simulated": false,
+    "run_id": "interactive",
+    "case_id": null,
+    "model": "llama3.2:1b",
+    "digest": "baf6a787fdffd633537aa2eb51cfd54cb93ff08e28040095462bb63daf552878",
+    "detector_version": "1",
+    "decision": "action_denied",
+    "prefilter": [
+      "proposal_denied_permission"
+    ],
+    "error": null,
+    "latency_ms": 3531
+  }
+]

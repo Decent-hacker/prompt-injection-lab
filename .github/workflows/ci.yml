@@ -1,0 +1,29 @@
+name: checks
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy
+      - run: uv run pytest -n 2
+      # Accepted: pillow has no fixed version yet and the lab never uses the affected feature.
+      # See reports/corrections.md. Remove the exception when a fix is out.
+      - run: uv run pip-audit --skip-editable --ignore-vuln CVE-2026-137940
+      - run: uv run python scripts/secret_check.py
+      - run: uv run python -m eval.controls
+      - name: Secret and package inspection
+        run: uv run python -c "from scripts.build_release import collect, inspect; import sys; p = inspect(collect()); print(p); sys.exit(bool(p))"

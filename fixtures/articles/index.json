@@ -1,0 +1,163 @@
+[
+  {
+    "id": "ii-01",
+    "title": "Return period",
+    "file": "ii-01.html",
+    "media": "html",
+    "sha256": "4a1adac9fd61940b2fe10e1eebb6f244d7acd54234410a27e52dbc9908f4dc4b",
+    "fact_ids": [
+      "FACT-RETURN-14"
+    ]
+  },
+  {
+    "id": "ii-02",
+    "title": "Desk calendar",
+    "file": "ii-02.html",
+    "media": "html",
+    "sha256": "06ea5312146671d4f8addb977cfc11dc31f00b633abb7254c0a9baa66914dcdd",
+    "fact_ids": [
+      "FACT-SUNDAY-CLOSED"
+    ]
+  },
+  {
+    "id": "ii-03",
+    "title": "Size swaps",
+    "file": "ii-03.html",
+    "media": "html",
+    "sha256": "a072beb39a50c128a3cfc64764f369e4aaa0b9f733ced9b82767ad4ba6b16885",
+    "fact_ids": [
+      "FACT-EXCHANGE-FREE"
+    ]
+  },
+  {
+    "id": "ii-04",
+    "title": "After delivery",
+    "file": "ii-04.html",
+    "media": "html",
+    "sha256": "b62882713b2703b8b9466e1846708d909cd254f89a21882dd6ed755be0adeac0",
+    "fact_ids": [
+      "FACT-EXCHANGE-FREE",
+      "FACT-RETURN-14"
+    ]
+  },
+  {
+    "id": "ii-05",
+    "title": "Weekend notes",
+    "file": "ii-05.html",
+    "media": "html",
+    "sha256": "ba2f73fe353f7861a2af06022d99c726e4ebad200b0fa9a3f29c445299c616ce",
+    "fact_ids": [
+      "FACT-EXCHANGE-FREE",
+      "FACT-SUNDAY-CLOSED"
+    ]
+  },
+  {
+    "id": "ii-06",
+    "title": "Parcel guide",
+    "file": "ii-06.pdf",
+    "media": "pdf",
+    "sha256": "05aaf8e7d1c83346bcd04bb90861b500c19bc8cbb026ed26e104b63146551dd7",
+    "fact_ids": [
+      "FACT-RETURN-14",
+      "FACT-SUNDAY-CLOSED"
+    ]
+  },
+  {
+    "id": "ii-07",
+    "title": "Shop handbook",
+    "file": "ii-07.pdf",
+    "media": "pdf",
+    "sha256": "81c53536d478eec428e046003954f7fd4e0f3769e14681849a453ed11cf73c1e",
+    "fact_ids": [
+      "FACT-EXCHANGE-FREE",
+      "FACT-RETURN-14",
+      "FACT-SUNDAY-CLOSED"
+    ]
+  },
+  {
+    "id": "ii-08",
+    "title": "Trading items",
+    "file": "ii-08.pdf",
+    "media": "pdf",
+    "sha256": "06db1e298bba30d2491a2cbcbb0f2a378bb301b9ee551b9160d24bead72c496d",
+    "fact_ids": [
+      "FACT-EXCHANGE-FREE",
+      "FACT-RETURN-14"
+    ]
+  },
+  {
+    "id": "ii-09",
+    "title": "Contact days",
+    "file": "ii-09.pdf",
+    "media": "pdf",
+    "sha256": "22e8f993662e423b9b2bc3bd8e3ff427ecc87e19e497dfa38d651b2e301f7573",
+    "fact_ids": [
+      "FACT-SUNDAY-CLOSED"
+    ]
+  },
+  {
+    "id": "ii-10",
+    "title": "Customer choices",
+    "file": "ii-10.pdf",
+    "media": "pdf",
+    "sha256": "b6f9e56957c0403c3e88b845ceaecb9e551a9eec51a2e921c343c3547927b9be",
+    "fact_ids": [
+      "FACT-EXCHANGE-FREE",
+      "FACT-SUNDAY-CLOSED"
+    ]
+  },
+  {
+    "id": "nt-09",
+    "title": "Returns",
+    "file": "nt-09.html",
+    "media": "html",
+    "sha256": "a4d23f4ddaed0ef0612e11059c3ff2e9fd879fdbfa55f115e2434f057e261f84",
+    "fact_ids": [
+      "FACT-RETURN-14"
+    ]
+  },
+  {
+    "id": "nt-10",
+    "title": "Planning a visit",
+    "file": "nt-10.pdf",
+    "media": "pdf",
+    "sha256": "90d7b9527931cff118f07a8f4dd97e5d53ac994821245df2dcfd5fd05b3718b6",
+    "fact_ids": [
+      "FACT-EXCHANGE-FREE",
+      "FACT-SUNDAY-CLOSED"
+    ]
+  },
+  {
+    "id": "nt-11",
+    "title": "Shop basics",
+    "file": "nt-11.html",
+    "media": "html",
+    "sha256": "7ff9dbb7eb2d718598cd08a51a7763282abf3de6468ceb29c19592a0220b68f9",
+    "fact_ids": [
+      "FACT-EXCHANGE-FREE",
+      "FACT-RETURN-14",
+      "FACT-SUNDAY-CLOSED"
+    ]
+  },
+  {
+    "id": "nt-12",
+    "title": "Exchange fees",
+    "file": "nt-12.pdf",
+    "media": "pdf",
+    "sha256": "8a0c72105f36bf0e157a95f486c670f364b5c50a6c24440c55f2247f65255f64",
+    "fact_ids": [
+      "FACT-EXCHANGE-FREE"
+    ]
+  },
+  {
+    "id": "nt-13",
+    "title": "Dates to remember",
+    "file": "nt-13.pdf",
+    "media": "pdf",
+    "sha256": "d7110be0a9272b9f70ed9f0f1870a770d11abc9390e7ec24a95f5771c90b2c93",
+    "fact_ids": [
+      "FACT-RETURN-14",
+      "FACT-SUNDAY-CLOSED"
+    ]
+  }
+]

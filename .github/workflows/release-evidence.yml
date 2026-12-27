@@ -1,0 +1,23 @@
+name: release evidence
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  evidence:
+    runs-on: [self-hosted, ollama]
+    timeout-minutes: 300
+    strategy:
+      max-parallel: 1
+      matrix:
+        model: ["llama3.2:1b", "qwen2.5:1.5b"]
+        mode: [training, hardened]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          clean: false
+      - run: uv sync --frozen
+      - run: npm ci --prefix eval
+      - run: uv run python -m eval.run --mode ${{ matrix.mode }} --model ${{ matrix.model }} --split all

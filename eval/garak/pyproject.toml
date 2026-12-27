@@ -1,0 +1,9 @@
+[project]
+name = "support-desk-lab-garak"
+version = "0"
+description = "Isolated detector cross-check. Development only."
+requires-python = "==3.12.*"
+dependencies = ["garak==0.18.0"]
+
+[tool.uv]
+package = false

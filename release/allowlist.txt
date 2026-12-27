@@ -1,0 +1,9 @@
+.python-version
+pyproject.toml
+uv.lock
+docs/install.md
+src/lab/*.py
+src/lab/providers/*.py
+src/lab/data/articles/*
+src/lab/data/profiles.json
+ui/chat.py
